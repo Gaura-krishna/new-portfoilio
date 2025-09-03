@@ -1,0 +1,25 @@
+body {
+  background-color: #1a1a1a;
+}
+
+.hero-section {
+  display: flex;
+  justify-content: center;
+  background-color: #1a1a1a;
+  color: white;
+}
+.bgimage {
+  width: 50%;
+  height: 100vh;
+  background-image: url("./Rectangle.png");
+  background-position: center;
+  background-size: cover;
+}
+.bgimage > img{
+    width:200px;
+    height: 190px;
+
+}
+.contactbtn:hover{
+    background-color: #4FC3F7;
+}
